@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <title>punto-1</title>
+</head>
+<body>
+    
+    <div class="d-flex justify-content-center my-2">
+        <a href="/index.html" class="text-decoration-none btn btn-outline-danger p-3">Atrás</a>
+    </div>
+    <div class="d-flex justify-content-center flex-wrap pt-3 bg-dark bg-gradient">
+        <h1 class="text-center text-danger text-decoration-underline">Adivina el "numero"</h1>
+        <form id="juego" class="d-flex justify-content-around w-100">
+            <input type="number" name="numero" id="numeroElegido" class="w-75 g-3">
+            <button type="submit" class="btn btn-outline-danger fs-4" id="cargar">Adivinar</button>
+        </form>
+        <p class="text-center text-danger fs-4 w-50 g-3" id="intentos"></p>
+        <p class="text-center text-danger fs-4 w-50 g-3" id="resultado"></p>
+        <button style="display: none" class="btn btn-outline-danger w-75 g-3" id="reiniciar">Reiniciar Juego</button>
+    </div>
+    <script src="./JS/Practica_1.js"></script>
+</body>
+</html>

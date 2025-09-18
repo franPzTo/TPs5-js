@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <title>punto-6</title>
+</head>
+<body>
+
+
+    <div class="d-flex justify-content-center my-2">
+        <a href="/index.html" class="text-decoration-none btn btn-outline-danger p-3">Atrás</a>
+    </div>
+    <div class="container-fluid bg-dark bg-gradient text-center">
+        <h1>Temporizador</h1>
+        <div class="input-tiempo ">
+            <input class="rounded-2" type="number" id="inputHoras" placeholder="HH" min="0" max="99">
+            <input class="rounded-2" type="number" id="inputMinutos" placeholder="MM" min="0" max="59">
+            <input class="rounded-2" type="number" id="inputSegundos" placeholder="SS" min="0" max="59">
+        </div>
+        <div id="tiempo">00:00:00</div>
+        <div class="botones">
+            <button id="btnIniciar" class="btn btn-outline-danger"> <span id="textIniciar">Iniciar</span><span id="textContinuar" class="d-none">Continuar</span></button>
+            <button id="btnPausar" class="btn btn-outline-danger">Pausar</button>
+            <button id="btnResetear" class="btn btn-outline-danger">Resetear</button>
+        </div>
+    </div>
+
+    <script src="./JS/Practica_6.js"></script>
+</body>
+</html>

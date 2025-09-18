@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <title>punto-2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .box{
+            max-width: 600px;
+            margin: 25px auto;
+            border: 1px solid #ccc;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        h1{
+            text-align: center;
+        }
+        input, label{
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body class="p-2">
+    <div class="d-flex justify-content-center">
+        <a href="/index.html" class="text-decoration-none btn btn-outline-danger p-3">Atrás</a>
+    </div>
+
+    <div class="box bg-dark bg-gradient text-danger fw-bolder">
+        <h1>Crear una Nueva Persona</h1>
+        <form id="personaForm">
+            <label for="nombre">Nombre:</label>
+            <input class="w-100 p-1" type="text" id="nombre" required>
+
+            <label for="apellido">Apellido:</label>
+            <input class="w-100 p-1" type="text" id="apellido" required>
+
+            <label for="edad">Edad:</label>
+            <input class="w-100 p-1" type="number" id="edad" required>
+
+            <label for="dni">DNI:</label>
+            <input class="w-100 p-1" type="text" id="dni" required>
+
+            <label for="sexo">Sexo:</label>
+            <select id="sexo" required>
+                <option value="H">Hombre</option>
+                <option value="M">Mujer</option>
+            </select>
+
+            <label for="peso">Peso (kg):</label>
+            <input class="w-100 p-1" type="number" id="peso" step="0.1" required>
+
+            <label for="altura">Altura (m):</label>
+            <input class="w-100 p-1" type="number" id="altura" step="0.01" required>
+
+            <label for="anioNacimiento">Año de Nacimiento:</label>
+            <input class="w-100 p-1" type="number" id="anioNacimiento" required>
+
+            <button class="btn btn-outline-danger mt-2 w-100 p-2" type="button" id="crearBtn">Crear Persona</button>
+            <button class="btn btn-outline-danger mt-2 w-100 p-2" type="button" id="mostrarGeneracionBtn" disabled>Mostrar Generación</button>
+            <button class="btn btn-outline-danger mt-2 w-100 p-2" type="button" id="esMayorBtn" disabled>¿Es Mayor de Edad?</button>
+            <button class="btn btn-outline-danger mt-2 w-100 p-2" type="button" id="mostrarDatosBtn" disabled>Mostrar Todos los Datos</button>
+        </form>
+    </div>
+    
+    <script src="./JS/Practica_2.js"></script>
+</body>
+</html>
